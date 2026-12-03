@@ -7,24 +7,24 @@ const Management = () => {
     {
       img: "/eclipse.png",
       name: "Timothy Ayodele",
-      position: "Chief Executive Officer",
+      position: "Chief Technology Officer",
       animation: "slide-down",
     },
     {
       img: "/cto.png",
-      name: "Bright Antia",
-      position: "Chief Technology Officer",
+      name: " Jesse Joan",
+      position: "MD/CTO",
       animation: "slide-right",
     },
     {
-      img: "/eclipse.png",
+      img: "/kasa.jpeg",
       name: "Kasarachi Lekwauwa",
       position: "Head of Legal and Compliance",
       animation: "fade-up",
     },
     {
-      img: "/eclipse.png",
-      name: "Jesse Joan",
+      img: "/bright.jpeg",
+      name: "Bright Antia",
       position: "HR/Admin",
       animation: "slide-left",
     },
@@ -59,8 +59,12 @@ const Management = () => {
             }`}
             data-aos={card.animation}
           >
-            <div>
-              <img src={card.img} alt={card.name} />
+            <div className="  rounded-full">
+              <img
+                className="w-[160px] h-[160px] rounded-full"
+                src={card.img}
+                alt={card.name}
+              />
             </div>
             <h1 className="font-semibold text-xl">{card.name}</h1>
             <p>{card.position}</p>
